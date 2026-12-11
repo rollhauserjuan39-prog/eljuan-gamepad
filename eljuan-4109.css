@@ -29,3 +29,20 @@
 .edit .controller {
   filter: drop-shadow(0 0 10px rgba(0, 153, 255, .35));
 }
+
+/* Canal: etiqueta de marca */
+.edit::after {
+  content: "ELJUAN_4109";
+  display: block;
+  width: max-content;
+  margin: 8px auto 0;
+  padding: 4px 12px;
+  color: #eaf8ff;
+  background: linear-gradient(90deg, #07121e, #06365a, #07121e);
+  border: 1px solid #00aaff;
+  border-radius: 5px;
+  font: 800 13px/1.2 Arial, sans-serif;
+  letter-spacing: 2px;
+  text-shadow: 0 0 7px #00aaff;
+  box-shadow: 0 0 10px rgba(0, 170, 255, .4);
+}
