@@ -1,0 +1,31 @@
+/* Eljuan_4109 — negro + azul electrico para Gamepad Viewer */
+.edit {
+  filter: drop-shadow(0 0 7px rgba(0, 174, 255, .45));
+}
+.edit .button,
+.edit .trigger,
+.edit .bumper,
+.edit .stick,
+.edit .dpad,
+.edit .face {
+  border-color: #087fc4 !important;
+  box-shadow: inset 0 0 8px rgba(0, 174, 255, .22), 0 0 5px rgba(0, 174, 255, .35) !important;
+}
+.edit .button.pressed,
+.edit .trigger.pressed,
+.edit .bumper.pressed,
+.edit .stick.pressed,
+.edit .dpad.pressed,
+.edit .face.pressed {
+  background: #00aaff !important;
+  color: #06111b !important;
+  box-shadow: 0 0 8px #00aaff, 0 0 18px #0077ff !important;
+}
+.edit .pressed {
+  background-color: #00aaff !important;
+  color: #06111b !important;
+}
+.edit .gamepad,
+.edit .controller {
+  filter: drop-shadow(0 0 10px rgba(0, 153, 255, .35));
+}
